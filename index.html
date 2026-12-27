@@ -1,225 +1,253 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Differences: Spot & Find It</title>
-  <meta name="description" content="Privacy Policy for Differences: Spot & Find It">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Differences: Spot &amp; Find It, published by ZigoPlay7.">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy | Differences: Spot &amp; Find It</title>
   <style>
     :root {
-      color-scheme: light;
+      color-scheme: light dark;
+      --bg: #f3f5f8;
+      --paper: #fff;
+      --text: #273244;
+      --heading: #142237;
+      --muted: #586579;
+      --line: #dce3ec;
+      --link: #1554b5;
+      --callout: #f0f5fc;
+      --accent: #3066b8;
     }
+    * { box-sizing: border-box; }
+    html { overflow-wrap: break-word; }
     body {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.65;
-      color: #222;
-      background: #f5f6f8;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
     }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 32px 20px 48px;
+    main { max-width: 960px; margin: 0 auto; padding: 32px 20px; }
+    article {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: clamp(22px, 5vw, 52px);
     }
-    .card {
-      background: #fff;
-      padding: 36px;
-      border-radius: 12px;
-      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
-    }
-    h1 {
-      margin-top: 0;
-      line-height: 1.2;
-    }
-    h2 {
-      margin-top: 32px;
-      line-height: 1.3;
-    }
-    a {
-      color: #1769aa;
-      word-break: break-word;
-    }
-    .updated {
-      color: #666;
-      font-size: 0.95rem;
-    }
-    .notice {
-      background: #f0f4f8;
-      border-left: 4px solid #607d8b;
-      padding: 12px 16px;
-      margin: 20px 0;
-    }
-    footer {
-      margin-top: 32px;
-      color: #666;
-      font-size: 0.9rem;
-    }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 24px; }
+    header p { margin: 6px 0; }
+    .game { color: var(--accent); font-size: 1.1rem; font-weight: 650; }
+    h1, h2, h3 { color: var(--heading); line-height: 1.35; }
+    h1 { font-size: clamp(2rem, 6vw, 2.8rem); margin: 4px 0 12px; letter-spacing: -.025em; }
+    h2 { font-size: 1.36rem; margin: 36px 0 12px; }
+    h3 { font-size: 1.06rem; margin: 22px 0 8px; }
+    p { margin: 0 0 14px; }
+    ul { margin-top: 8px; padding-left: 24px; }
+    li { padding-left: 3px; margin-bottom: 7px; }
+    a { color: var(--link); text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+    .updated, .small { color: var(--muted); font-size: .92rem; }
+    .notice { background: var(--callout); border-left: 4px solid var(--accent); border-radius: 6px; padding: 15px 18px; margin: 22px 0; }
+    .notice p:last-child { margin-bottom: 0; }
+    nav { padding: 0 0 4px; }
+    nav ul { margin: 8px 0 0; columns: 2; gap: 24px; }
+    nav li { break-inside: avoid; }
+    section { scroll-margin-top: 18px; }
+    footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
     @media (max-width: 600px) {
-      .container { padding: 16px 10px 28px; }
-      .card { padding: 22px 18px; }
+      main { padding: 12px 10px; }
+      article { padding: 23px 18px; border-radius: 12px; }
+      nav ul { columns: 1; }
+      h2 { font-size: 1.24rem; }
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101722; --paper: #172130; --text: #dce5f0; --heading: #f0f5ff;
+        --muted: #acb9cc; --line: #334156; --link: #9bc2ff; --callout: #202e43;
+        --accent: #9bc2ff;
+      }
+    }
+    @media print {
+      :root { color-scheme: light; --bg: #fff; --paper: #fff; --text: #222; --heading: #111; --muted: #444; --line: #ccc; --link: #164c9b; --callout: #f5f5f5; --accent: #164c9b; }
+      main, article { max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; }
+      h2, h3 { break-after: avoid; }
     }
   </style>
 </head>
 <body>
-  <main class="container">
-    <article class="card">
-      <h1>Privacy Policy</h1>
-      <p class="updated"><strong>Game:</strong> Differences: Spot & Find It<br>
-      <strong>Last updated:</strong> November 22, 2026</p>
-
-      <p>
-        This Privacy Policy explains how Differences: Spot & Find It
-        ("the Game") handles information when you use the Game.
-      </p>
+  <main>
+    <article aria-labelledby="policy-title">
+      <header>
+        <p class="game">Differences: Spot &amp; Find It</p>
+        <h1 id="policy-title">Privacy Policy</h1>
+        <p><strong>Developer:</strong> ZigoPlay7</p>
+        <p class="updated"><strong>Last updated:</strong> December 27, 2026</p>
+      </header>
 
       <div class="notice">
-        The Game does not require you to create an account and does not directly
-        collect information such as your name, postal address, or phone number.
-        However, the Game may use third-party services, including advertising
-        services, that may collect certain device, advertising, and usage
-        information as described below.
+        <p>This Privacy Policy describes how ZigoPlay7 ("we", "us" or "our") handles information in the mobile game Differences: Spot &amp; Find It ("the Game"). You do not need an email address, password or social media login to play. The Game uses an automatically generated player profile, on-device game progress, an online star leaderboard when connected to our servers, Google advertising services and optional Google Play purchases.</p>
+        <p>Privacy questions or data deletion requests: <a href="mailto:zigoplay7@gmail.com">zigoplay7@gmail.com</a>.</p>
       </div>
 
-      <h2>1. Developer Information</h2>
-      <p>
-        <strong>Developer:</strong> ZigoPlay7<br>
-        <strong>Contact email:</strong> zigoplay7@gmail.com
-      </p>
+      <nav aria-label="Privacy policy contents">
+        <strong>Contents</strong>
+        <ul>
+          <li><a href="#information">Information we handle</a></li>
+          <li><a href="#leaderboard">Player profile and leaderboard</a></li>
+          <li><a href="#advertising">Advertising and consent</a></li>
+          <li><a href="#purchases">In-app purchases</a></li>
+          <li><a href="#purposes">How information is used</a></li>
+          <li><a href="#sharing">Data sharing</a></li>
+          <li><a href="#data-deletion">Retention and data deletion</a></li>
+          <li><a href="#rights">Your privacy rights</a></li>
+          <li><a href="#children">Children's privacy</a></li>
+          <li><a href="#security">Data security</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ul>
+      </nav>
 
-      <h2>2. Information We Collect</h2>
-      <p>
-        We do not require users to create an account and we do not intentionally
-        collect directly identifying information through the Game.
-      </p>
-      <p>
-        Depending on the services and SDKs enabled in the Game, certain
-        information may be processed automatically, such as:
-      </p>
-      <ul>
-        <li>Device and app information, such as device type, operating system version, app version, language, and related technical information.</li>
-        <li>Advertising information, such as an advertising identifier or similar identifier used for advertising and measurement.</li>
-        <li>Usage and diagnostic information, such as ad interactions, crash information, performance information, and basic event data.</li>
-        <li>Approximate location information that may be inferred or used by third-party advertising services where permitted and applicable.</li>
-      </ul>
+      <section id="information">
+        <h2>1. Information We Handle</h2>
+        <h3>Information saved on your device</h3>
+        <p>The Game stores progress and settings locally so that you can continue playing. This may include:</p>
+        <ul>
+          <li>Completed levels, earned stars, coins, lives, boosters, items, rewards and event progress.</li>
+          <li>Your game-generated Player ID, nickname, selected in-game avatar and profile frame, and a private authentication key for online profile requests.</li>
+          <li>Game preferences, local purchase and reward-delivery records, advertising consent preferences, and cached data needed for normal operation.</li>
+        </ul>
+        <p>Your complete local game progress is not uploaded to the leaderboard server. The online profile and leaderboard data transmitted to our server are described in Section 2.</p>
+        <h3>Information you provide</h3>
+        <p>You may choose a nickname or contact us for support. If you email us, we receive your email address and the information you choose to include. The Game does not require your real name, postal address, phone number or email address to create a player profile. Please avoid including personal or sensitive information in your nickname or support messages unless it is necessary to resolve a request.</p>
+        <h3>Information processed by third-party services</h3>
+        <p>Google advertising, consent and billing services may process device, interaction, diagnostic and transaction information as described below. Our website or server hosting provider may also record normal technical access information, such as IP addresses, request times and server status, to operate and secure its services.</p>
+      </section>
 
-      <h2>3. Advertising and Third-Party Services</h2>
-      <p>
-        The Game may display advertisements provided by third-party advertising
-        services, such as Google AdMob. These services may collect and process
-        information from your device to provide, personalize, measure, and
-        improve advertising and related services, subject to their own privacy
-        policies and applicable laws.
-      </p>
-      <p>
-        Google explains how it uses data when apps use Google services here:
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
-          How Google uses information from sites or apps that use our services
-        </a>.
-      </p>
-      <p>
-        You can also review Google's privacy policy here:
-        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
-          Google Privacy Policy
-        </a>.
-      </p>
+      <section id="leaderboard">
+        <h2>2. Player Profile and Online Leaderboard</h2>
+        <p>The Game creates a player profile automatically. When the online profile and star leaderboard are enabled and available, the Game communicates with our server to issue or recognize your Player ID, maintain a unique display name and update your ranking.</p>
+        <p>Our profile and leaderboard server may receive and retain:</p>
+        <ul>
+          <li>Your game-generated Player ID and profile creation date and time. The Player ID format may contain the creation date and time.</li>
+          <li>Your chosen nickname and assigned display name.</li>
+          <li>Your selected in-game avatar and frame identifiers.</li>
+          <li>Your submitted total stars, best accepted star total, and the time the best score was updated.</li>
+          <li>A one-way SHA-256 hash of your randomly generated profile authentication key, used to recognize authorized profile and leaderboard requests. The private key is transmitted to authenticate requests but is not stored in the profile registry in its original form.</li>
+        </ul>
+        <p><strong>Information visible to other players:</strong> the online leaderboard can display your Player ID, display name, avatar, profile frame, star total and ranking position to other users of the Game. Authentication keys and their hashes are not part of public leaderboard results. Do not use a nickname that reveals your real identity or contact information.</p>
+        <p>The leaderboard is based on stars rather than your level number. It uses server-side checks on submitted scores to help maintain ranking integrity. The service does not use your Google account credentials or contact list to identify you.</p>
+      </section>
 
-      <h2>4. How Information Is Used</h2>
-      <p>
-        Information processed by the Game or its third-party service providers
-        may be used for purposes such as:
-      </p>
-      <ul>
-        <li>Providing and operating the Game.</li>
-        <li>Showing and measuring advertisements.</li>
-        <li>Preventing fraud, abuse, and invalid advertising activity.</li>
-        <li>Monitoring crashes, diagnosing technical problems, and improving performance.</li>
-        <li>Understanding general Game usage and improving features and user experience.</li>
-      </ul>
+      <section id="advertising">
+        <h2>3. Advertising and Privacy Choices</h2>
+        <h3>Google AdMob</h3>
+        <p>The Game uses Google AdMob through the Google Mobile Ads SDK to display interstitial advertisements and optional rewarded advertisements. Google and participating advertising partners may collect or receive information from your device, depending on the SDK, your privacy choices and the availability of ads. This may include:</p>
+        <ul>
+          <li>IP address, which may be used to determine an approximate geographic area.</li>
+          <li>Device and app information, such as operating system, app version, advertising identifiers, app set identifiers and, where applicable, other identifiers associated with accounts on the device.</li>
+          <li>App and advertising interactions, such as launches, taps, ad impressions, clicks and video views.</li>
+          <li>SDK and app performance information, diagnostics, and signals used to detect fraud, invalid traffic and abuse.</li>
+        </ul>
+        <p>This information is used to deliver, measure and improve ads, support ad-related analytics, protect the advertising service against misuse, and personalize ads where permitted. The Game may display personalized, non-personalized or limited ads depending on your choices, applicable requirements and Google's available advertising services. Limited ads may still involve technical information and, where enabled, fraud-prevention storage technologies.</p>
 
-      <h2>5. Sharing of Information</h2>
-      <p>
-        We do not sell your personal information. Information may be processed or
-        shared with third-party service providers when necessary to provide their
-        services, including advertising, analytics, crash reporting, security,
-        and technical infrastructure.
-      </p>
-      <p>
-        These third parties may process information according to their own terms,
-        privacy policies, and applicable legal requirements.
-      </p>
+        <h3>Google User Messaging Platform (UMP)</h3>
+        <p>The Game uses Google's User Messaging Platform to manage advertising privacy messages and consent signals. Depending on your region, this may include consent choices in the European Economic Area (EEA), the United Kingdom and Switzerland, or applicable privacy choices in the United States.</p>
+        <p>Google's consent system helps determine whether ad requests may be made. When a privacy message is required, the Game presents the available choices. When Google requires a privacy options entry point, the <strong>Privacy Options</strong> button appears in the Game's Settings, allowing you to review or change available choices, including withdrawing consent or exercising applicable advertising opt-outs. Choices and available messages may differ by region and device.</p>
+        <p>You can also manage available advertising identifier and privacy settings on your Android device or through <a href="https://myadcenter.google.com/">My Ad Center</a>. Changing your choices may affect advertising personalization or ad availability, but does not require you to create an account in the Game.</p>
+        <p>For further information, see:</p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+          <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a></li>
+          <li><a href="https://developers.google.com/admob/unity/privacy/play-data-disclosure">Google Mobile Ads SDK data disclosures</a></li>
+          <li><a href="https://support.google.com/admob/answer/10105530">Google's explanation of limited ads</a></li>
+        </ul>
+      </section>
 
-      <h2>6. Data Retention and Deletion</h2>
-      <p>
-        The Game does not provide user accounts and therefore does not maintain
-        an account database containing user profile information.
-      </p>
-      <p>
-        Information processed by third-party services may be retained according
-        to the respective provider's policies and legal obligations. Because the
-        Game does not maintain a user account, there is generally no in-app
-        account deletion process.
-      </p>
-      <p>
-        For requests concerning information handled directly by the developer,
-        contact us using the privacy contact email above. For information handled
-        by third-party services, you may need to contact the relevant provider
-        directly.
-      </p>
+      <section id="purchases">
+        <h2>4. In-App Purchases</h2>
+        <p>The Game is free to play and offers optional purchases of virtual coin packs and a prepaid, one-month option that removes interstitial ads. This prepaid option does not renew automatically and does not remove the ability to choose rewarded ads. Interstitial ads may resume when the prepaid entitlement expires.</p>
+        <p>Real-money purchases are processed through Google Play Billing. Google handles payment and billing information under its own terms and privacy policy. We do not receive your full payment card number, bank account information or Google account password.</p>
+        <p>To verify purchases, deliver virtual items, prevent duplicate rewards, check purchase status and restore eligible prepaid entitlements, the Game may process product identifiers, purchase tokens, receipts or transaction references, purchase dates and status, prices, currencies and entitlement expiration information. The Game maintains local delivery or entitlement records for these purposes.</p>
+        <p>Purchases or entry fees that use only earned or purchased in-game coins are game activities, not separate real-money transactions processed by Google Play. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> for information about Google's handling of billing and account data.</p>
+      </section>
 
-      <h2>7. Children's Privacy</h2>
-      <p>
-        The Game is not intended to knowingly collect personal information from
-        children. We do not knowingly request names, email addresses, or other
-        directly identifying information from children through the Game.
-      </p>
-      <p>
-        Where required by applicable law or platform policy, advertising and data
-        collection features are configured or limited appropriately for the
-        intended audience.
-      </p>
+      <section id="purposes">
+        <h2>5. How Information Is Used</h2>
+        <p>We use information as necessary to:</p>
+        <ul>
+          <li>Provide the Game, save progress and preferences, and operate its features and recurring events.</li>
+          <li>Maintain player profiles, unique display names and the online star leaderboard.</li>
+          <li>Verify purchases, grant items and rewards, and manage prepaid ad-removal entitlements.</li>
+          <li>Deliver advertising and manage applicable advertising privacy choices.</li>
+          <li>Maintain technical reliability, help protect the Game and its services against misuse, and respond to support or privacy requests.</li>
+          <li>Meet applicable legal and regulatory obligations.</li>
+        </ul>
+        <p>Where applicable law requires a legal basis for processing, we rely on the appropriate basis for the activity, such as providing requested services, legitimate interests in operating and securing those services, consent where required, or compliance with legal obligations.</p>
+      </section>
 
-      <h2>8. Security</h2>
-      <p>
-        We take reasonable measures to protect information handled directly by
-        the Game. Third-party providers are responsible for the security of data
-        they process under their respective systems, policies, and contractual
-        or legal obligations.
-      </p>
+      <section id="sharing">
+        <h2>6. Data Sharing and International Processing</h2>
+        <p>Information may be disclosed to the following recipients for the purposes described in this policy:</p>
+        <ul>
+          <li><strong>Other players:</strong> the public leaderboard information described in Section 2.</li>
+          <li><strong>Google and advertising partners:</strong> advertising, consent management, measurement and invalid-traffic prevention.</li>
+          <li><strong>Google Play:</strong> purchase processing, validation and entitlement management.</li>
+          <li><strong>Hosting and technical service providers:</strong> infrastructure used to operate and protect our profile and leaderboard service and this website.</li>
+          <li><strong>Authorities or other recipients:</strong> where disclosure is necessary to comply with applicable law, respond to lawful requests or protect rights and security.</li>
+        </ul>
+        <p>We do not sell our player-profile or leaderboard records for money. Advertising-related disclosures may be considered a sale, sharing or targeted advertising under certain privacy laws. Where applicable, use the available advertising privacy choices described in Section 3 or contact us to exercise your rights.</p>
+        <p>Service providers may process information in countries other than your own. Their handling of information is subject to applicable requirements and their respective privacy practices.</p>
+      </section>
 
-      <h2>9. Your Choices</h2>
-      <p>
-        Depending on your device, location, applicable law, and the advertising
-        services used by the Game, you may have choices relating to personalized
-        advertising, advertising identifiers, or consent for certain data
-        processing.
-      </p>
-      <p>
-        You can manage available advertising and privacy controls through your
-        device settings and, where applicable, through consent or privacy
-        controls presented by the Game or its advertising providers.
-      </p>
+      <section id="data-deletion">
+        <h2>7. Data Retention and Deletion</h2>
+        <p>On-device game progress and settings are generally retained until they are changed, reset, cleared or removed by the player or the operating system. Clearing the Game's app data or uninstalling it may permanently remove local progress, virtual items and the local player identifier. This does not automatically remove the associated online profile or leaderboard records, or cancel purchases managed by Google Play.</p>
+        <p>Online profile and leaderboard records are kept to maintain persistent player identities and rankings. There is currently no automatic expiration date for these records. They may remain on our server after you stop playing or uninstall the Game, unless they are removed following a valid deletion request or are no longer needed. Support communications are retained as needed to handle requests. Limited information may be retained where necessary for security, fraud prevention, legal obligations or resolving disputes. Third-party service providers retain their information under their own policies and applicable requirements.</p>
 
-      <h2>10. Changes to This Privacy Policy</h2>
-      <p>
-        We may update this Privacy Policy from time to time to reflect changes
-        to the Game, third-party services, legal requirements, or our privacy
-        practices. The updated version will be posted at the same privacy policy
-        URL with a revised "Last updated" date.
-      </p>
+        <h3>Request deletion of your player data</h3>
+        <p>To request deletion of your online player profile and associated leaderboard records:</p>
+        <ol>
+          <li>Open the Game and locate your Player ID in the player profile, if available.</li>
+          <li>Email <a href="mailto:zigoplay7@gmail.com?subject=Differences%20-%20Player%20Data%20Deletion%20Request">zigoplay7@gmail.com</a> with the subject <strong>Differences - Player Data Deletion Request</strong>.</li>
+          <li>Include your Player ID, if available, and describe the data you want deleted.</li>
+        </ol>
+        <p>We may request additional information reasonably necessary to verify the request. Never send a private authentication key, password or payment card details. Once verified, we will handle the deletion of the associated profile and leaderboard data, subject to legally permitted retention requirements. Deleting an online profile may remove its ranking and associated identity and does not automatically restore or refund in-game items.</p>
+        <p>To remove local progress as well, clear the Game's app data or uninstall the Game through your device settings. For information retained independently by Google, use Google's privacy and account controls. If you cannot access your Player ID anymore, you may still contact us for assistance.</p>
+      </section>
 
-      <h2>11. Contact Us</h2>
-      <p>
-        If you have questions, requests, or concerns about this Privacy Policy
-        or the Game's privacy practices, please contact:
-      </p>
-      <p>
-        <strong>Developer:</strong> ZigoPlay7<br>
-        <strong>Email:</strong> zigoplay7@gmail.com
-      </p>
+      <section id="rights">
+        <h2>8. Your Privacy Rights and Choices</h2>
+        <p>Depending on your location and applicable law, you may have rights to access or receive information about your personal data, correct it, request deletion, obtain a copy, restrict or object to certain processing, or withdraw consent.</p>
+        <p>Users in jurisdictions that provide rights relating to targeted advertising, sale or sharing of personal information may also exercise applicable opt-out rights through the Game's available Privacy Options or by contacting us. If you disagree with the outcome of a privacy request, you may contact us for further review and may have the right to complain to your local privacy or data protection authority.</p>
+        <p>To exercise any applicable rights regarding data handled by ZigoPlay7, email <a href="mailto:zigoplay7@gmail.com">zigoplay7@gmail.com</a>. We may verify your request before taking action.</p>
+      </section>
 
-      <footer>
-        &copy; 2026 ZigoPlay7. All rights reserved.
-      </footer>
+      <section id="children">
+        <h2>9. Children's Privacy</h2>
+        <p>The Game does not ask players to provide a date of birth, real name, email address or telephone number to play. Players should not include personal information in their public display names.</p>
+        <p>If you are a parent or guardian and believe a child has provided personal information that should not have been collected, please contact us at <a href="mailto:zigoplay7@gmail.com">zigoplay7@gmail.com</a> so that we can review the situation and take appropriate action, including deletion where required.</p>
+      </section>
+
+      <section id="security">
+        <h2>10. Data Security</h2>
+        <p>We use technical measures intended to protect player data, including HTTPS for online profile and leaderboard connections and hashed authentication-key storage on the profile server. The public leaderboard does not disclose authentication credentials. Google uses its own security measures when processing advertising and billing information. No electronic storage or transmission method can guarantee absolute security.</p>
+      </section>
+
+      <section id="changes">
+        <h2>11. Changes to This Privacy Policy</h2>
+        <p>We may update this policy when the Game, its features, service providers, privacy practices or applicable requirements change. The updated policy will be posted at this URL with a revised last-updated date. Where required, we will provide additional notice or seek new consent.</p>
+      </section>
+
+      <section id="contact">
+        <h2>12. Contact Us</h2>
+        <p>For questions, privacy requests, concerns or assistance with player data deletion, please contact:</p>
+        <p><strong>Developer:</strong> ZigoPlay7<br>
+          <strong>Game:</strong> Differences: Spot &amp; Find It<br>
+          <strong>Email:</strong> <a href="mailto:zigoplay7@gmail.com">zigoplay7@gmail.com</a></p>
+      </section>
+      <footer>&copy; 2026 ZigoPlay7. All rights reserved.</footer>
     </article>
   </main>
 </body>
